@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Notes Search</title>
+</head>
+<body>
+
+    <h1>Notes</h1>
+
+    <form method="POST">
+
+        <input type="text" name="title" placeholder="Add note">
+        <button type="submit">Add</button>
+
+    </form>
+
+    <br>
+
+    <form method="POST">
+
+        <input type="text" name="search" placeholder="Search notes">
+        <button type="submit">Search</button>
+
+    </form>
+
+    <hr>
+
+    {% for n in notes %}
+
+        <h3>{{ n }}</h3>
+        <hr>
+
+    {% endfor %}
+
+</body>
+</html>
